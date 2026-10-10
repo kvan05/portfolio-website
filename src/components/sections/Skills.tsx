@@ -29,7 +29,6 @@ export function Skills() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <span className="text-3xl mb-4 block">🎯</span>
           <h2 className="text-3xl md:text-5xl font-bold mb-4">{t.skills.title}</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             {t.skills.subtitle}

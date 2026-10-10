@@ -107,10 +107,33 @@ export const en = {
     metaLabels: {
       type: "Type",
       duration: "Duration",
-      role: "Technologies",
-      tech: "Role"
+      tech: "Technologies",
+      role: "Role"
     },
+    problemLabel: "Problem / Challenge",
+    solutionLabel: "Solution & Architecture",
     items: [
+      {
+        title: "Lumora - Ticket Marketplace",
+        description: "",
+        problem: "Resolving race condition seat reservation conflicts during flash ticket sales, the lack of interactive visual seat layouts, and fraud/duplicate ticket risks during event check-ins.",
+        solution: "Built a Next.js + Express architecture; leveraged Prisma Transactions for temporary reservation locking (preventing overbooking); integrated PayOS automated payments with Resend E-ticket delivery; developed a real-time QR check-in camera module via Socket.io and a 4-tier RBAC system (Admin, Organizer, Staff, Buyer).",
+        highlights: [
+          "Interactive Seat Map: Allows users to zoom, select seats intuitively, and track seat status in real-time.",
+          "Automated Booking & Payment Processing: Guarantees 0% duplicate bookings during high traffic peaks; auto-issues unique QR code E-tickets sent to buyer email in < 2 seconds.",
+          "Real-Time Camera Check-in Scanner: Mobile staff module with < 300ms QR scan latency, synchronized instantly via Socket.io to completely prevent counterfeit or duplicate entries.",
+          "Admin Dashboard & Revenue Reconciliation: Visual analytics dashboard for revenue tracking, event approval workflows, and transparent payouts/settlement for organizers."
+        ],
+        tags: ["Next.js", "TypeScript", "Express.js", "Prisma ORM", "PostgreSQL", "Socket.io"],
+        meta: {
+          type: "Capstone Project",
+          duration: "2025 – 2026",
+          tech: "Next.js 16, TypeScript, Tailwind CSS, Express.js, Prisma, PostgreSQL, Socket.io, PayOS, Resend",
+          role: "Full-stack Developer"
+        },
+        links: { github: "https://github.com/kvan05/Lumora", live: "https://lumora.pro.vn" },
+        image: "/lumora-preview.png"
+      },
       {
         title: "Cakewalk App – Omnichannel Sales System",
         description: "",
@@ -127,7 +150,8 @@ export const en = {
           tech: "Flutter, Dart, SQL Server, REST API",
           role: "Lead Developer"
         },
-        links: { github: "https://github.com/kvan05/App_CakeWalk", live: undefined }
+        links: { github: "https://github.com/kvan05/App_CakeWalk", live: undefined },
+        image: "/appcake.png"
       },
       {
         title: "Cakewalk – E-Commerce Website",
@@ -145,7 +169,8 @@ export const en = {
           tech: "Next.js, TypeScript, Prisma, PostgreSQL",
           role: "Full-stack Developer"
         },
-        links: { github: "https://github.com/kvan05/Cakewalk", live: "https://github.com/kvan05/Cakewalk" }
+        links: { github: "https://github.com/kvan05/Cakewalk", live: "https://github.com/kvan05/Cakewalk" },
+        image: "/web.png"
       },
       {
         title: "Recipe Search System",
@@ -165,7 +190,8 @@ export const en = {
           tech: "Basic Web, SQL, Git",
           role: "Developer"
         },
-        links: { github: "https://github.com/kvan05/C-M-_Web", live: "https://github.com/kvan05/C-M-_Web" }
+        links: { github: "https://github.com/kvan05/C-M-_Web", live: "https://github.com/kvan05/C-M-_Web" },
+        image: "/webna.png"
       }
     ]
   },
@@ -175,12 +201,12 @@ export const en = {
     items: [
       {
         year: "2022 - Present",
-        title: "🎓 Education: Computer Science",
+        title: "Education: Computer Science",
         description: "Final-year IT student in HCMC. Successfully completed core modules: Data Structures & Algorithms, Database Management Systems (DBMS), Advanced Web Development, Advanced Mobile App Development."
       },
       {
         year: "Practical Experience",
-        title: "💼 System Analysis & Software Development",
+        title: "System Analysis & Software Development",
         description: "Proficient in building Work Breakdown Structures (WBS) to manage Agile progress. Designed ERD systems normalizing data up to 3NF before backend coding. Directly transforming ideas into complete applications."
       }
     ]

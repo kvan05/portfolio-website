@@ -40,8 +40,8 @@ function AnimatedCounter({ value, text }: { value: number; text: string }) {
 export function Statistics() {
   const { t } = useLanguage();
   const stats = [
-    { value: 3, text: t.statistics.projects },
-    { value: 5, text: t.statistics.frameworks },
+    { value: t.projects.items.length, text: t.statistics.projects },
+    { value: 6, text: t.statistics.frameworks },
     { value: 2, text: t.statistics.mobile },
     { value: 4, text: t.statistics.databases },
   ];

@@ -125,9 +125,7 @@ export function About() {
         {/* Personal Strengths */}
         <div className="text-center mb-12">
           <h3 className="text-2xl md:text-3xl font-bold">
-            <span className="mr-2">✨</span>
             {t.about.strengthsTitle}
-            <span className="ml-2">✨</span>
           </h3>
         </div>
 

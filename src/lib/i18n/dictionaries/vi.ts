@@ -28,7 +28,7 @@ export const vi = {
   },
   about: {
     title: "Giới thiệu bản thân",
-    subtitle: "Xin chào! Mình là Khánh Vân, hiện là sinh viên năm cuối chuyên ngành Khoa học Máy tính. Hành trình đến với Công nghệ Thông tin của mình không chỉ dừng lại ở các bài lý thuyết trên giảng đường, mà là sự thôi thúc biến các ý tưởng trong đời sống thành những dòng code chạy được.\n\nMình đặc biệt hứng thú với việc xây dựng các kiến trúc hệ thống đồng bộ (Omnichannel), nơi mà Web và Mobile App có thể giao tiếp mượt mà với nhau. Đối với mình, một ứng dụng tốt không chỉ cần giao diện đẹp mà quan trọng hơn hết là logic xử lý phía sau phải an toàn, tốc độ phản hồi nhanh và có khả năng mở rộng tốt.",
+    subtitle: "Xin chào! Tôi là Khánh Vân, hiện là sinh viên năm cuối chuyên ngành Khoa học Máy tính. Hành trình đến với Công nghệ Thông tin của tôi không chỉ dừng lại ở các bài lý thuyết trên giảng đường, mà là sự thôi thúc biến các ý tưởng trong đời sống thành những dòng code chạy được.\n\nTôi đặc biệt hứng thú với việc xây dựng các kiến trúc hệ thống đồng bộ (Omnichannel), nơi mà Web và Mobile App có thể giao tiếp mượt mà với nhau. Đối với tôi, một ứng dụng tốt không chỉ cần giao diện đẹp mà quan trọng hơn hết là logic xử lý phía sau phải an toàn, tốc độ phản hồi nhanh và có khả năng mở rộng tốt.",
     goalsTitle: "Định hướng nghề nghiệp",
     goalsDesc: "Mục tiêu hiện tại: Tìm kiếm cơ hội thực tập và làm việc chính thức tại các doanh nghiệp công nghệ chuyên nghiệp, tham gia vào các dự án thực tế để rèn luyện quy trình phát triển phần mềm chuẩn Agile/Scrum.\n\nGiá trị cốt lõi mang lại: Sự kết hợp giữa tư duy logic của Khoa học Máy tính, khả năng lập trình đa nền tảng (Next.js/Flutter) và sự cẩn thận, nhạy bén với dữ liệu.",
     profile: {
@@ -107,10 +107,33 @@ export const vi = {
     metaLabels: {
       type: "Loại hình",
       duration: "Thời gian",
-      role: "Công nghệ",
-      tech: "Vai trò"
+      tech: "Công nghệ",
+      role: "Vai trò"
     },
+    problemLabel: "Vấn đề",
+    solutionLabel: "Giải pháp",
     items: [
+      {
+        title: "Lumora - Ticket Marketplace",
+        description: "",
+        problem: "Giải quyết bài toán xung đột giữ chỗ (race condition) khi mở bán vé giờ cao điểm, thiếu sơ đồ ghế ngồi trực quan và rủi ro gian lận/trùng lặp vé khi soát vé sự kiện.",
+        solution: "Xây dựng kiến trúc Next.js + Express; áp dụng Prisma Transaction để khóa giữ chỗ tạm thời (chống overbooking); tích hợp thanh toán PayOS tự động gửi E-ticket qua Resend; xây dựng module quét mã QR soát vé real-time qua Socket.io và hệ thống phân quyền 4 cấp độ (Admin, Organizer, Staff, Buyer).",
+        highlights: [
+          "Sơ đồ chọn ghế tương tác (Interactive Seat Map): Cho phép người dùng thu phóng, chọn chỗ trực quan và cập nhật trạng thái ghế theo thời gian thực.",
+          "Xử lý đặt vé & Thanh toán tự động: Đảm bảo 100% không trùng lặp ghế/vé khi lượng truy cập cao; tự động xuất E-ticket kèm QR code duy nhất gửi về email trong < 2 giây.",
+          "Soát vé Real-time qua Camera: Module Staff quét QR trực tiếp với độ trễ < 300ms, đồng bộ tức thì qua Socket.io để ngăn chặn tuyệt đối vé giả và quét trùng.",
+          "Quản trị & Đối soát doanh thu: Dashboard thống kê doanh thu trực quan, xét duyệt sự kiện và quản lý dòng tiền thanh toán/rút tiền minh bạch cho ban tổ chức."
+        ],
+        tags: ["Next.js", "TypeScript", "Express.js", "Prisma ORM", "PostgreSQL", "Socket.io"],
+        meta: {
+          type: "Đồ án",
+          duration: "2025 – 2026",
+          tech: "Next.js 16, TypeScript, Tailwind CSS, Express.js, Prisma, PostgreSQL, Socket.io, PayOS, Resend",
+          role: "Full-stack Developer"
+        },
+        links: { github: "https://github.com/kvan05/Lumora", live: "https://lumora.pro.vn" },
+        image: "/lumora-preview.png"
+      },
       {
         title: "Cakewalk App – Quản lý bán hàng đa kênh",
         description: "",
@@ -127,7 +150,8 @@ export const vi = {
           tech: "Flutter, Dart, SQL Server, REST API",
           role: "Developer chính"
         },
-        links: { github: "https://github.com/kvan05/App_CakeWalk", live: undefined }
+        links: { github: "https://github.com/kvan05/App_CakeWalk", live: undefined },
+        image: "/appcake.png"
       },
       {
         title: "Cakewalk – Website E-Commerce chuyên sâu",
@@ -145,7 +169,8 @@ export const vi = {
           tech: "Next.js, TypeScript, Prisma, PostgreSQL",
           role: "Full-stack Developer"
         },
-        links: { github: "https://github.com/kvan05/Cakewalk", live: "https://github.com/kvan05/Cakewalk" }
+        links: { github: "https://github.com/kvan05/Cakewalk", live: "https://github.com/kvan05/Cakewalk" },
+        image: "/web.png"
       },
       {
         title: "Hệ thống tìm kiếm công thức nấu ăn",
@@ -165,7 +190,8 @@ export const vi = {
           tech: "Web cơ bản, SQL, Git",
           role: "Developer"
         },
-        links: { github: "https://github.com/kvan05/C-M-_Web", live: "https://github.com/kvan05/C-M-_Web" }
+        links: { github: "https://github.com/kvan05/C-M-_Web", live: "https://github.com/kvan05/C-M-_Web" },
+        image: "/webna.png"
       }
     ]
   },
@@ -175,12 +201,12 @@ export const vi = {
     items: [
       {
         year: "2022 - Hiện tại",
-        title: "🎓 Học vấn: Khoa học Máy tính",
+        title: "Học vấn: Khoa học Máy tính",
         description: "Sinh viên năm cuối ngành CNTT tại TP.HCM. Hoàn thành tốt các học phần cốt lõi: Cấu trúc dữ liệu và giải thuật, Cơ sở dữ liệu (DBMS), Lập trình Web chuyên sâu, Lập trình di động nâng cao."
       },
       {
         year: "Kinh nghiệm thực tiễn",
-        title: "💼 Phân tích & Phát triển phần mềm",
+        title: "Phân tích & Phát triển phần mềm",
         description: "Thành thạo xây dựng Sơ đồ phân rã công việc (WBS) để quản lý tiến độ Agile. Thiết kế hệ thống ERD chuẩn hóa dữ liệu lên đến dạng chuẩn 3 (3NF) trước khi tiến hành code backend. Trực tiếp hiện thực hóa ý tưởng thành ứng dụng hoàn chỉnh."
       }
     ]
@@ -240,8 +266,8 @@ export const vi = {
     databases: "Hệ quản trị CSDL"
   },
   whyWork: {
-    title: "Tại sao nên chọn mình",
-    subtitle: "Hơn cả việc viết code, mình mang đến góc nhìn hệ thống và kỹ năng giải quyết vấn đề hiệu quả.",
+    title: "Tại sao nên chọn tôi",
+    subtitle: "Hơn cả việc viết code, tôi mang đến góc nhìn hệ thống và kỹ năng giải quyết vấn đề hiệu quả.",
     items: [
       {
         title: "Tư duy hệ thống",
@@ -263,11 +289,11 @@ export const vi = {
   },
   techSphere: {
     title: "Công nghệ cốt lõi",
-    subtitle: "Các công cụ và nền tảng mình sử dụng để phát triển sản phẩm."
+    subtitle: "Các công cụ và nền tảng tôi sử dụng để phát triển sản phẩm."
   },
   contact: {
     title: "Liên hệ & Kết nối",
-    subtitle: "Cảm ơn quý nhà tuyển dụng đã dành thời gian xem qua Portfolio của mình. Mình luôn sẵn sàng cho một buổi phỏng vấn hoặc trao đổi sâu hơn về các giải pháp kỹ thuật mà mình có thể đóng góp cho sự phát triển của công ty.",
+    subtitle: "Cảm ơn quý nhà tuyển dụng đã dành thời gian xem qua Portfolio của tôi. Tôi luôn sẵn sàng cho một buổi phỏng vấn hoặc trao đổi sâu hơn về các giải pháp kỹ thuật mà tôi có thể đóng góp cho sự phát triển của công ty.",
     header: "Sẵn sàng làm việc On-site và đồng hành cùng dự án của bạn.",
     location: "Thành phố Hồ Chí Minh, Việt Nam",
     sayHello: "Gửi Email Ngay"
