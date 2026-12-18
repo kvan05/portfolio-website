@@ -202,12 +202,25 @@ export const vi = {
       {
         year: "2022 - Hiện tại",
         title: "Học vấn: Khoa học Máy tính",
-        description: "Sinh viên năm cuối ngành CNTT tại TP.HCM. Hoàn thành tốt các học phần cốt lõi: Cấu trúc dữ liệu và giải thuật, Cơ sở dữ liệu (DBMS), Lập trình Web chuyên sâu, Lập trình di động nâng cao."
+        description: "Sinh viên năm cuối ngành CNTT tại TP.HCM. Hoàn thành tốt các học phần cốt lõi: Cấu trúc dữ liệu và giải thuật, Cơ sở dữ liệu (DBMS), Lập trình Web chuyên sâu, Lập trình di động nâng cao.",
+        highlights: [] as string[]
+      },
+      {
+        year: "2022 - 2026",
+        title: "Content – Công ty TNHH Tấm Bakery",
+        description: "",
+        highlights: [
+          "Lên ý tưởng và sáng tạo nội dung cho các nền tảng mạng xã hội như Facebook, Instagram.",
+          "Viết bài giới thiệu sản phẩm, chương trình khuyến mãi và nội dung quảng bá thương hiệu.",
+          "Cập nhật nội dung thường xuyên, đảm bảo hình ảnh và thông điệp thương hiệu nhất quán.",
+          "Theo dõi tương tác, nắm bắt xu hướng và đề xuất nội dung phù hợp nhằm tăng độ nhận diện thương hiệu."
+        ]
       },
       {
         year: "Kinh nghiệm thực tiễn",
         title: "Phân tích & Phát triển phần mềm",
-        description: "Thành thạo xây dựng Sơ đồ phân rã công việc (WBS) để quản lý tiến độ Agile. Thiết kế hệ thống ERD chuẩn hóa dữ liệu lên đến dạng chuẩn 3 (3NF) trước khi tiến hành code backend. Trực tiếp hiện thực hóa ý tưởng thành ứng dụng hoàn chỉnh."
+        description: "Thành thạo xây dựng Sơ đồ phân rã công việc (WBS) để quản lý tiến độ Agile. Thiết kế hệ thống ERD chuẩn hóa dữ liệu lên đến dạng chuẩn 3 (3NF) trước khi tiến hành code backend. Trực tiếp hiện thực hóa ý tưởng thành ứng dụng hoàn chỉnh.",
+        highlights: [] as string[]
       }
     ]
   },

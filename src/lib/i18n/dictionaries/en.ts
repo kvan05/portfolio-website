@@ -202,12 +202,25 @@ export const en = {
       {
         year: "2022 - Present",
         title: "Education: Computer Science",
-        description: "Final-year IT student in HCMC. Successfully completed core modules: Data Structures & Algorithms, Database Management Systems (DBMS), Advanced Web Development, Advanced Mobile App Development."
+        description: "Final-year IT student in HCMC. Successfully completed core modules: Data Structures & Algorithms, Database Management Systems (DBMS), Advanced Web Development, Advanced Mobile App Development.",
+        highlights: [] as string[]
+      },
+      {
+        year: "2022 - 2026",
+        title: "Content Creator – Tam Bakery Co., Ltd.",
+        description: "",
+        highlights: [
+          "Ideated and created engaging content for social media platforms including Facebook and Instagram.",
+          "Wrote copy for product launches, promotional campaigns, and brand awareness initiatives.",
+          "Updated content regularly while maintaining consistent brand imagery and messaging.",
+          "Monitored audience engagement, tracked trends, and proposed tailored content to boost brand visibility."
+        ]
       },
       {
         year: "Practical Experience",
         title: "System Analysis & Software Development",
-        description: "Proficient in building Work Breakdown Structures (WBS) to manage Agile progress. Designed ERD systems normalizing data up to 3NF before backend coding. Directly transforming ideas into complete applications."
+        description: "Proficient in building Work Breakdown Structures (WBS) to manage Agile progress. Designed ERD systems normalizing data up to 3NF before backend coding. Directly transforming ideas into complete applications.",
+        highlights: [] as string[]
       }
     ]
   },

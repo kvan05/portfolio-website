@@ -77,7 +77,19 @@ export function Experience() {
                         <>
                           <h3 className="text-2xl font-bold">{exp.title}</h3>
                           <span className="text-primary font-mono text-sm inline-block my-2">{exp.year}</span>
-                          <p className="text-muted-foreground">{exp.description}</p>
+                          {exp.description && (
+                            <p className="text-muted-foreground">{exp.description}</p>
+                          )}
+                          {exp.highlights && exp.highlights.length > 0 && (
+                            <ul className="space-y-1.5 text-muted-foreground text-sm mt-2">
+                              {exp.highlights.map((item, idx) => (
+                                <li key={idx} className="flex items-start justify-end gap-2">
+                                  <span>{item}</span>
+                                  <span className="text-primary mt-0.5 shrink-0">•</span>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
                         </>
                       ) : (
                         <div className="text-left">
@@ -99,7 +111,19 @@ export function Experience() {
                         <>
                           <h3 className="text-2xl font-bold">{exp.title}</h3>
                           <span className="text-primary font-mono text-sm inline-block my-2">{exp.year}</span>
-                          <p className="text-muted-foreground">{exp.description}</p>
+                          {exp.description && (
+                            <p className="text-muted-foreground">{exp.description}</p>
+                          )}
+                          {exp.highlights && exp.highlights.length > 0 && (
+                            <ul className="space-y-1.5 text-muted-foreground text-sm mt-2">
+                              {exp.highlights.map((item, idx) => (
+                                <li key={idx} className="flex items-start justify-end gap-2">
+                                  <span>{item}</span>
+                                  <span className="text-primary mt-0.5 shrink-0">•</span>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
                         </>
                       ) : (
                         <div className="text-left">
@@ -119,7 +143,19 @@ export function Experience() {
                   >
                     <span className="text-primary font-mono text-sm mb-2 block">{exp.year}</span>
                     <h3 className="text-xl font-bold mb-2">{exp.title}</h3>
-                    <p className="text-muted-foreground text-sm">{exp.description}</p>
+                    {exp.description && (
+                      <p className="text-muted-foreground text-sm">{exp.description}</p>
+                    )}
+                    {exp.highlights && exp.highlights.length > 0 && (
+                      <ul className="space-y-1.5 text-muted-foreground text-sm mt-2">
+                        {exp.highlights.map((item, idx) => (
+                          <li key={idx} className="flex items-start gap-2">
+                            <span className="text-primary mt-0.5 shrink-0">•</span>
+                            <span>{item}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </motion.div>
                 </div>
               );
