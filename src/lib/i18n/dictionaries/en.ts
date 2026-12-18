@@ -10,9 +10,9 @@ export const en = {
     hireMe: "Hire Me",
   },
   hero: {
-    available: "Web & Mobile Developer Intern / Junior Full-Stack Developer",
+    available: "Web & Mobile Developer / Junior Full-Stack Developer",
     titlePart1: "",
-    titlePart2: "Web & Mobile Developer Intern",
+    titlePart2: "Web & Mobile Developer",
     titlePart3: "|",
     titlePart4: "Computer Science Student",
     roles: [
@@ -30,7 +30,7 @@ export const en = {
     title: "About Me",
     subtitle: "Hello! I'm Khanh Van, a final-year Computer Science student. My journey into Information Technology doesn't just stop at theoretical lectures but is driven by the urge to turn everyday ideas into runnable code.\n\nI am particularly interested in building synchronous system architectures (Omnichannel), where Web and Mobile Apps can communicate seamlessly. To me, a good application needs not only an aesthetic interface but, more importantly, secure, fast-responding, and highly scalable backend logic.",
     goalsTitle: "Career Orientation",
-    goalsDesc: "Current Goal: Seeking internship and full-time opportunities at professional tech companies, participating in real projects to practice Agile/Scrum software development processes.\n\nCore Value: The combination of Computer Science logical thinking, cross-platform programming skills (Next.js/Flutter), and a careful, data-sensitive approach.",
+    goalsDesc: "Current Goal: Seeking full-time opportunities at professional tech companies, participating in real projects to practice Agile/Scrum software development processes.\n\nCore Value: The combination of Computer Science logical thinking, cross-platform programming skills (Next.js/Flutter), and a careful, data-sensitive approach.",
     profile: {
       name: "Phan Thi Khanh Van",
       dob: "25/05/2004",
@@ -256,7 +256,7 @@ export const en = {
         year: "Year 1 – 2",
         title: "Technology Specialization",
         role: "Full-Stack Engineer",
-        description: "Transitioning from Intern to Junior/Mid-level. Optimizing Clean Code skills, applying Design Patterns in Flutter/Next.js. Deep diving into Web/Mobile security (JWT, OAuth2) to protect data integrity."
+        description: "Growing from Junior to Mid-level. Optimizing Clean Code skills, applying Design Patterns in Flutter/Next.js. Deep diving into Web/Mobile security (JWT, OAuth2) to protect data integrity."
       },
       {
         year: "Year 3 – 4",

@@ -10,9 +10,9 @@ export const vi = {
     hireMe: "Tuyển dụng",
   },
   hero: {
-    available: "Thực tập sinh Lập trình Web & Mobile / Junior Full-Stack Developer",
+    available: "Lập trình viên Web & Mobile / Junior Full-Stack Developer",
     titlePart1: "",
-    titlePart2: "Web & Mobile Developer Intern",
+    titlePart2: "Web & Mobile Developer",
     titlePart3: "|",
     titlePart4: "Computer Science Student",
     roles: [
@@ -30,7 +30,7 @@ export const vi = {
     title: "Giới thiệu bản thân",
     subtitle: "Xin chào! Tôi là Khánh Vân, hiện là sinh viên năm cuối chuyên ngành Khoa học Máy tính. Hành trình đến với Công nghệ Thông tin của tôi không chỉ dừng lại ở các bài lý thuyết trên giảng đường, mà là sự thôi thúc biến các ý tưởng trong đời sống thành những dòng code chạy được.\n\nTôi đặc biệt hứng thú với việc xây dựng các kiến trúc hệ thống đồng bộ (Omnichannel), nơi mà Web và Mobile App có thể giao tiếp mượt mà với nhau. Đối với tôi, một ứng dụng tốt không chỉ cần giao diện đẹp mà quan trọng hơn hết là logic xử lý phía sau phải an toàn, tốc độ phản hồi nhanh và có khả năng mở rộng tốt.",
     goalsTitle: "Định hướng nghề nghiệp",
-    goalsDesc: "Mục tiêu hiện tại: Tìm kiếm cơ hội thực tập và làm việc chính thức tại các doanh nghiệp công nghệ chuyên nghiệp, tham gia vào các dự án thực tế để rèn luyện quy trình phát triển phần mềm chuẩn Agile/Scrum.\n\nGiá trị cốt lõi mang lại: Sự kết hợp giữa tư duy logic của Khoa học Máy tính, khả năng lập trình đa nền tảng (Next.js/Flutter) và sự cẩn thận, nhạy bén với dữ liệu.",
+    goalsDesc: "Mục tiêu hiện tại: Tìm kiếm cơ hội làm việc chính thức tại các doanh nghiệp công nghệ chuyên nghiệp, tham gia vào các dự án thực tế để rèn luyện quy trình phát triển phần mềm chuẩn Agile/Scrum.\n\nGiá trị cốt lõi mang lại: Sự kết hợp giữa tư duy logic của Khoa học Máy tính, khả năng lập trình đa nền tảng (Next.js/Flutter) và sự cẩn thận, nhạy bén với dữ liệu.",
     profile: {
       name: "Phan Thị Khánh Vân",
       dob: "25/05/2004",
@@ -256,7 +256,7 @@ export const vi = {
         year: "Năm 1 – Năm 2",
         title: "Chuyên sâu Công nghệ",
         role: "Full-Stack Engineer",
-        description: "Chuyển đổi từ vị trí Intern lên Junior/Mid-level. Tối ưu hóa kỹ năng viết Clean Code, áp dụng Design Pattern vào Flutter/Next.js. Nghiên cứu sâu về bảo mật Web/Mobile (JWT, OAuth2) để bảo vệ toàn vẹn dữ liệu."
+        description: "Phát triển vững chắc từ vị trí Junior lên Mid-level. Tối ưu hóa kỹ năng viết Clean Code, áp dụng Design Pattern vào Flutter/Next.js. Nghiên cứu sâu về bảo mật Web/Mobile (JWT, OAuth2) để bảo vệ toàn vẹn dữ liệu."
       },
       {
         year: "Năm 3 – Năm 4",
