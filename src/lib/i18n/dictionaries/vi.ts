@@ -21,7 +21,6 @@ export const vi = {
       "Web Developer",
       "Mobile Developer",
     ],
-    description: "Đóng gói tư duy logic thành các sản phẩm công nghệ thực tế, lấy trải nghiệm người dùng làm trung tâm và tối ưu hiệu năng làm thước đo.",
     viewProjects: "Xem Dự án",
     downloadResume: "Tải CV",
     scroll: "Cuộn xuống",

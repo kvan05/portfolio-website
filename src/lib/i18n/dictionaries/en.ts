@@ -21,7 +21,6 @@ export const en = {
       "Web Developer",
       "Mobile Developer",
     ],
-    description: "Packaging logical thinking into practical technology products, centered on user experience and measured by performance optimization.",
     viewProjects: "View Projects",
     downloadResume: "Download Resume",
     scroll: "Scroll down",
