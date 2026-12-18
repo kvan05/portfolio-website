@@ -21,6 +21,7 @@ export const vi = {
       "Web Developer",
       "Mobile Developer",
     ],
+    description: " ",
     viewProjects: "Xem Dự án",
     downloadResume: "Tải CV",
     scroll: "Cuộn xuống",

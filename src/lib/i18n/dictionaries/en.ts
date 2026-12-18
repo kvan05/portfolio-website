@@ -21,6 +21,7 @@ export const en = {
       "Web Developer",
       "Mobile Developer",
     ],
+    description: " ",
     viewProjects: "View Projects",
     downloadResume: "Download Resume",
     scroll: "Scroll down",
